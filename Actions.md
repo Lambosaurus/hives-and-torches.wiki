@@ -88,7 +88,11 @@ Your character makes a careful 5 foot step. This does **not** trigger an attack 
 
 ## Draw a weapon
 `secondary`
-Your character draws a weapon.
+Your character draws or sheathes a weapon. They may also swap a weapon using this action, I.e., sheathe their sword and ready a bow.
+
+## Reload a weapon
+`secondary`, `unsafe`
+Some mechanical weapons require the use of your secondary action to reload them, such as [crossbows](Weapons#Crossbow). This is in addition to the action required to fire them normally. When expecting a fight, it can reasonably assumed that weapons are already loaded.
 
 ## Attack of opportunity
 `reaction`
