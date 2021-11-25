@@ -1,12 +1,12 @@
 # Inflicted status effects
 
-## Grappled:
+## Grappled
 A grappled character may not move using the move or manoeuvring actions.
 The grappled character may use its action to attempt to escape the grapple using a strength test against the grappler.
 
 Attacks made against a grappled target are made with an [advantage](rolls#Advantage).
 
-## Prone:
+## Prone
 
 A prone character is lying on the ground. Their ability to move is reduced, and it is difficult to fight.
 
