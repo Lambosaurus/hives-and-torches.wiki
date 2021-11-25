@@ -67,9 +67,12 @@ The grappled foe may use its primary action to make a strength test against you 
 
 ## Off hand attack
 `secondary`
-If your character has a weapon in their off hand, and has already attacked with their primary action, they may make a second attack. This follows the rules of a melee attack, but has the following restrictions:
+If your character has a weapon in their off hand, they may make a second attack at the same time as a primary attack.
+This follows the rules of a melee attack, but has the following restrictions:
  * Both weapons must be `light`
- * Both attacks will be at [disadvantage](rolls#Disadvantage).
+ * Both attacks will be at [disadvantage](rolls#Disadvantage)
+
+Tip: You may simply roll the secondary attack at the same time as your primary attack for speed.
 
 ## Push
 `secondary`
